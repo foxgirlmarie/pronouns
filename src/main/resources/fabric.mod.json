@@ -10,7 +10,7 @@
 	"contact": {
 	},
 	"license": "MIT",
-	"icon": "assets/pronoundb/logo.png",
+	"icon": "assets/pronoundb/icon.png",
 	"environment": "client",
 	"entrypoints": {
 		"main": [
