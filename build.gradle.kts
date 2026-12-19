@@ -37,6 +37,9 @@ dependencies {
     implementation(libs.meowdding.chroma) {
         capabilities { requireCapabilities("me.owdding:chroma-${stonecutter.current.version}:${libs.versions.meowdding.chroma}") }
     }
+    include(libs.meowdding.chroma) {
+        capabilities { requireCapabilities("me.owdding:chroma-${stonecutter.current.version}:${libs.versions.meowdding.chroma}") }
+    }
 
 	runtimeOnly(versionedCatalog["hypixel.modapi.fabric"])
 
