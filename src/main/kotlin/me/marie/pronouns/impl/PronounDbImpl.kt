@@ -5,9 +5,9 @@ import me.marie.pronouns.Pronouns
 import me.marie.pronouns.util.Multithreading
 import me.marie.pronouns.util.RequestUtil
 import me.marie.pronouns.util.sendPrefixed
+import me.owdding.chroma.gradient.textShader
+import me.owdding.chroma.gradient.util.GradientShader
 import me.owdding.ktmodules.Module
-import me.owdding.lib.rendering.text.builtin.GradientTextShader
-import me.owdding.lib.rendering.text.textShader
 import net.minecraft.network.chat.Component
 import tech.thatgravyboat.skyblockapi.api.events.base.Subscription
 import tech.thatgravyboat.skyblockapi.api.events.time.TickEvent
@@ -51,7 +51,7 @@ object PronounDbImpl {
     fun getPronounExtensionComponent(uuid: Uuid): Component? {
         val pronouns = getPronouns(uuid).takeUnless { it == listOf(PronounEnum.UNKNOWN) } ?: return null
         val decoration = getDecoration(uuid) ?: Decoration.NONE
-        val gradient = GradientTextShader(decoration.colors)
+        val gradient = GradientShader(decoration.colors)
 
         val displayNames = pronouns.map {
             val debug = if (Pronouns.debug) Text.of(" (${cache[uuid]?.since()?.inWholeSeconds ?: "N/A"}s old)") else CommonText.EMPTY

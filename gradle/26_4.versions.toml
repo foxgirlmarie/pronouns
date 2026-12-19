@@ -1,0 +1,14 @@
+[versions]
+minecraft = "26.4"
+minecraft-start = "26.4"
+minecraft-end = "26.4.1"
+fabricApi = "0.170.0+26.4.1"
+
+hypixel-modapi-fabric = "1.0.3+build.1+mc26.1"
+
+[libraries]
+
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabricApi = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabricApi" }
+
+hypixel-modapi-fabric = { module = "maven.modrinth:hypixel-mod-api", version.ref = "hypixel-modapi-fabric" }

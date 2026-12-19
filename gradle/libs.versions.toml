@@ -1,11 +1,11 @@
 [versions]
 fabricLoader = "0.20.1"
 fabricKt = "1.14.4+kotlin.2.5.0"
-loom = "1.19-SNAPSHOT"
+loom = "1.20-SNAPSHOT"
 
 meowdding-ktmodules = "1.0.9"
-skyblockapi = "4.3.4"
-meowdding-lib = "4.3.10"
+meowdding-chroma = "1.0.0"
+skyblockapi = "4.3.7"
 
 kotlin = "2.5.0"
 ksp = "2.3.13"
@@ -19,7 +19,7 @@ fabricLoader = { module = "net.fabricmc:fabric-loader", version.ref = "fabricLoa
 fabricKt = { module = "net.fabricmc:fabric-language-kotlin", version.ref = "fabricKt" }
 
 skyblockapi = { module = "tech.thatgravyboat:skyblock-api", version.ref = "skyblockapi" }
-meowdding-lib = { module = "me.owdding.meowdding-lib:meowdding-lib", version.ref = "meowdding-lib" }
+meowdding-chroma = { module = "me.owdding:chroma", version.ref = "meowdding-chroma" }
 meowdding-ktmodules = { module = "me.owdding.ktmodules:KtModules", version.ref = "meowdding-ktmodules" }
 
 google-gson = { module = "com.google.code.gson:gson", version.ref = "google-gson" }

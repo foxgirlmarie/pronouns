@@ -33,18 +33,10 @@ dependencies {
     include(libs.skyblockapi) {
         capabilities { requireCapability("tech.thatgravyboat:skyblock-api-${stonecutter.current.version}") }
     }
-    api(libs.meowdding.lib) {
-        capabilities { requireCapability("me.owdding.meowdding-lib:meowdding-lib-${stonecutter.current.version}") }
-    }
-    include(libs.meowdding.lib) {
-        capabilities { requireCapability("me.owdding.meowdding-lib:meowdding-lib-${stonecutter.current.version}") }
-    }
 
-    // All needed for mlib rn ?????????
-    includeImplementation(versionedCatalog["resourceful.lib"])
-    includeImplementation(versionedCatalog["resourceful.config"])
-    includeImplementation(versionedCatalog["placeholders"])
-    includeImplementation(versionedCatalog["olympus"])
+    implementation(libs.meowdding.chroma) {
+        capabilities { requireCapabilities("me.owdding:chroma-${stonecutter.current.version}:${libs.versions.meowdding.chroma}") }
+    }
 
 	runtimeOnly(versionedCatalog["hypixel.modapi.fabric"])
 
